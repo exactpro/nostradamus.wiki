@@ -1,6 +1,6 @@
 ## File Upload
 
-1)Choose an xml file
+1) Choose an xml file
 
 XML files exported from JIRA are used for analysis and further training
 
