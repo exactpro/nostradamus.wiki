@@ -81,3 +81,5 @@ The top list the most significant **terms** is built **based on the initially up
 [[/images/Analytical_tab/Most_sign_terms.png|Most_sign_terms]]
 
 Example: the top list of the most significant terms for the Critical Priority
+
+[[/images/Analytical_tab/most_sign_terms_crit.png|most_sign_terms_crit]]
