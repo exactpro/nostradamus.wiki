@@ -22,3 +22,13 @@ Here’s an example of entering a rule for defining an area of testing:
 Area1=component11|component12,Area2=component21|component22
 
 The areas are separated by commas, no spaces. After the ‘equals’ sign, the components are separated by ‘|’, no spaces.
+
+3) Press the Submit button
+
+File upload may take some time. This is due to the calculation of various indicators. 
+
+## Working with Uploaded Files
+
+When the file is uploaded, a notification of a successful upload will appear.
+
+[[/images/Analytical_tab/Submit.png|Submit]]
