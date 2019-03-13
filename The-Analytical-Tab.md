@@ -54,12 +54,30 @@ The filtering is performed against the following fields
 | Labels | Separation by comma |
 | Description | Search by entered symbols |
 | Count of comments | The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value. |
-| Count of attachments| Search by entered symbols |
-| Created | Search by entered symbols |
-| Resolved | Search by entered symbols |
-| Time to Resolve (TTR) | Search by entered symbols |
+| Count of attachments| The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value. |
+| Created | The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value. |
+| Resolved | The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value. |
+| Time to Resolve (TTR) | The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value. |
 
 
 After entering the filter values, press Apply.
 
 [[/images/Analytical_tab/Apply.png|Apply]]
+
+For entering new filters, first press Reset Filter
+
+## Text Analysis Panel
+
+The top of the most frequent (most frequently used) **terms** is built **based on the initially uploaded selection.**
+
+[[/images/Analytical_tab/Most_freq_terms.png|Most_freq_terms]]
+
+The extended list is made available by pressing the ‘More’ button
+
+[[/images/Analytical_tab/Most_freq_terms_more.png|Most_freq_terms_more]]
+
+The top list the most significant **terms** is built **based on the initially uploaded selection and the chosen category.** In the current version, such a category implies the values of the Priority or the Resolution fields. Building a new list of top terms for a new category may take some time. 
+
+[[/images/Analytical_tab/Most_sign_terms.png|Most_sign_terms]]
+
+Example: the top list of the most significant terms for the Critical Priority
