@@ -12,7 +12,7 @@ If there’s no need to mark the areas of testing for bug reports, keep the defa
 
 If it’s necessary to mark the areas of testing for the bugs, choose the marking mode
 
-[[/images/Analytical_tab/Marking_Test_Areas_yes.png|Marking_Test_Areas_no]]
+[[/images/Analytical_tab/Marking_Test_Areas_no.png|Marking_Test_Areas_no]]
 
 Then, enter the areas of testing and the rules defining what they comprise. The semi-automated marking is currently performed via the Components field marking. 
 
@@ -32,3 +32,11 @@ File upload may take some time. This is due to the calculation of various indica
 When the file is uploaded, a notification of a successful upload will appear.
 
 [[/images/Analytical_tab/Submit.png|Submit]]
+
+The analytical tab looks like this:
+
+[[/images/Analytical_tab/Analysis_Tab.png|Analysis_Tab]]
+
+## The Filter Panel
+
+[[/images/Analytical_tab/Filter_panel.png|Filter_panel]]
