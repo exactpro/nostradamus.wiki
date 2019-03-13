@@ -40,3 +40,36 @@ The analytical tab looks like this:
 ## The Filter Panel
 
 [[/images/Analytical_tab/Filter_panel.png|Filter_panel]]
+
+The filtering is performed against the following fields 
+
+* Summary
+Search by entered symbols
+* Status
+Selection from the list
+* Project name
+Selection from the list
+* Priority
+Selection from the list
+* Resolution
+Selection from the list
+* Components
+Separation by comma
+* Labels
+Separation by comma
+* Description
+Search by entered symbols
+* Count of comments 
+The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value.
+* Count of attachments
+The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value.
+* Created
+The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value.
+* Resolved
+The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value.
+* Time to Resolve (TTR)
+The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value.
+
+After entering the filter values, press Apply.
+
+[[/images/Analytical_tab/Apply.png|Apply]]
