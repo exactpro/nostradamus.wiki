@@ -1,5 +1,3 @@
-[[/images/Single_prediction/menu.png|menu]]
-
 The work of this mode requires the existence of some built models.
 
 Enter the text of the potential bug report into the input field.
