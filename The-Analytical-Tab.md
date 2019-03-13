@@ -82,4 +82,43 @@ The top list the most significant **terms** is built **based on the initially up
 
 Example: the top list of the most significant terms for the Critical Priority
 
+[[/images/Analytical_Tab/most_sign_terms_crit.png|most_sign_terms_crit]]
 
+## Panel “Stat Info”
+
+The information is presented as max/min/mean/ standard deviation
+This information is presented for TTR (time to resolve), the number of files attached to the bug report, and the number of comments.
+
+The panel is recalculated according to the filters (new filter = new values)
+
+[[/images/Analytical_Tab/Stat_info.png|Stat_info]]
+
+## The Cumulative Chart of Defect Submission 
+
+The chart can be organized by periods
+1 week
+10 days
+3 months
+6 months
+1 year
+
+[[/images/Analytical_Tab/Cum_chart.png|Cum_chart]]
+
+[[/images/Analytical_Tab/Cum_chart1.png|Cum_chart1]]
+
+## Distribution Chart
+
+Relative frequency and frequency density charts are built for the time to resolve (TTR), the number of files attached to the bug report, and the number of comments
+
+
+[[/images/Analytical_Tab/Distribution.png|Distribution]]
+
+[[/images/Analytical_Tab/Distr_X.png|Distr_X]]
+
+[[/images/Analytical_Tab/Distr_vis.png|Distr_vis]]
+
+## Model training and building
+
+It’s necessary to select ‘yes’ in the drop-down Marking the Areas of Testing menu
+
+hen, press the Train button. If the yes flag is not chosen for Marking the Areas of Testing, then the Train button will be disabled.
