@@ -4,16 +4,19 @@
 
 XML files exported from JIRA are used for analysis and further training
 
-
-
 2) Marking the Areas of Testing
 
 If there’s no need to mark the areas of testing for bug reports, keep the default mode.
 
+[[/images/Analytical_tab/Marking_Test_Areas_yes.png|Marking_Test_Areas_yes]]
 
 If it’s necessary to mark the areas of testing for the bugs, choose the marking mode
 
+[[/images/Analytical_tab/Marking_Test_Areas_yes.png|Marking_Test_Areas_no]]
+
 Then, enter the areas of testing and the rules defining what they comprise. The semi-automated marking is currently performed via the Components field marking. 
+
+[[/images/Analytical_tab/Areas_of_testing.png|Areas_of_testing]]
 
 Here’s an example of entering a rule for defining an area of testing:
 Area1=component11|component12,Area2=component21|component22
