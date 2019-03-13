@@ -50,6 +50,15 @@ The filtering is performed against the following fields
 | Project name | Selection from the list |
 | Priority | Selection from the list |
 | Resolution | Selection from the list |
+| Components | Separation by comma |
+| Labels | Separation by comma |
+| Description | Search by entered symbols |
+| Count of comments | The range limits are indicated (i.e. to and from). If the lower/higher limit is not filled in, then the limit range is indicated in relation to the other known limit value, e.g. lower/higher than the known limit value. |
+| Count of attachments| Search by entered symbols |
+| Created | Search by entered symbols |
+| Resolved | Search by entered symbols |
+| Time to Resolve (TTR) | Search by entered symbols |
+
 
 After entering the filter values, press Apply.
 
