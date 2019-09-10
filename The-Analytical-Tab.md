@@ -1,29 +1,10 @@
 ## File Upload
 
-1) Choose an xml file
+1) Choose one or several xml files
 
 XML files exported from JIRA are used for analysis and further training
 
-2) Marking the Areas of Testing
-
-If there’s no need to mark the areas of testing for bug reports, keep the default mode.
-
-[[/images/Analytical_Tab/Marking_Test_Areas_yes.png|Marking_Test_Areas_yes]]
-
-If it’s necessary to mark the areas of testing for the bugs, choose the marking mode
-
-[[/images/Analytical_Tab/Marking_Test_Areas_no.png|Marking_Test_Areas_no]]
-
-Then, enter the areas of testing and the rules defining what they comprise. The semi-automated marking is currently performed via the Components field marking. 
-
-[[/images/Analytical_Tab/Areas_of_testing.png|Areas_of_testing]]
-
-Here’s an example of entering a rule for defining an area of testing:
-Area1=component11|component12,Area2=component21|component22
-
-The areas are separated by commas, no spaces. After the ‘equals’ sign, the components are separated by ‘|’, no spaces.
-
-3) Press the Submit button
+2) Press the Submit button
 
 File upload may take some time. This is due to the calculation of various indicators. 
 
