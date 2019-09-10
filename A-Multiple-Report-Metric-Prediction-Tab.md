@@ -1,4 +1,4 @@
-[[/images/Multiple_prediction/menu.png|menu| width=100]] 
+[[/images/Multiple_prediction/menu.png|menu| width=40]] 
 
 The work of this mode requires the existence of some built models.
 Choose an xml file
