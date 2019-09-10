@@ -1,4 +1,6 @@
-[[/images/Multiple_prediction/menu.png = 250x250|menu]] 
+
+![] (/images/Multiple_prediction/menu.png){:height="50%" width="50%"}
+
 
 The work of this mode requires the existence of some built models.
 Choose an xml file
