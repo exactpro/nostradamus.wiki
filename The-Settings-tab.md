@@ -46,4 +46,34 @@ Example: piece of XML file
 
 If there’s no need to mark the areas of testing for bug reports, keep the default mode.
 
-The Name column is used for entering the name of the area of testing. You can enter the components that describe your area in the Area of testing column.
+The _Name_ column is used for entering the name of the area of testing. You can enter the components that describe your area in the _Area of testing_ column.
+
+The **+** button is used for adding a new area. The **X** button is used for removing an area. 
+
+[[/images/Settings/AoT1.png|AoT1]]
+
+[[/images/Settings/AoT2.png|AoT2]]
+
+**Axes for significant words**
+
+
+In the _REFERRING TO_ unit, you can set the fields, according to which significant words are calculated.
+
+[[/images/Settings/Referring_to.png|Referring_to]]
+
+**Resolution Settings**
+
+
+In the _RESOLUTION SETTINGS FOR SINGLE MODE_ unit, you can set values of the Resolution field, according to which predictions are calculated and displayed as Resolution pie charts.
+
+[[/images/Settings/Res_set.png|Res_set]]
+
+
+**Table Settings for Multiple Mode**
+
+
+Table settings are presented in this unit. This table describes what kind of details will be displayed in the GUI in the event of multiple predictions.
+
+[[/images/Settings/Table.png|Table]]
+
+
