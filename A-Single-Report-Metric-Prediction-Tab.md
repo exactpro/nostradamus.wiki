@@ -6,7 +6,7 @@ Enter the text of the potential bug report into the input field and click on the
 
 [[/images/Single_prediction/Text_area.png|Text_area]]
 
-Left-click on any part of this field. Recommendations are formed in the form of probabilities of a specific priority, time to resolve range, resolution or area of testing type. The exact probability value is indicated on mouseover of a bar chart column or pie chart sector.
+Recommendations are formed in the form of probabilities of a specific priority, time to resolve range, resolution or area of testing type. The exact probability value is indicated on mouseover of a bar chart column or pie chart sector.
 
 [[/images/Single_prediction/Bar_chart.png|Bar_chart]]
 
