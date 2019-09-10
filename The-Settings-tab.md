@@ -31,12 +31,12 @@ There are several types of fields that can be used.
 
 Example: piece of XML file
 
-    _<customfield id="customfield_12311940" >_
-        _<customfieldname>Rank</customfieldname>_
-        _<customfieldvalues>_
-            _<customfieldvalue>1|hystrb:</customfieldvalue>_
-        _</customfieldvalues>_
-    _</customfield>_
+    <customfield id="customfield_12311940" >
+        <customfieldname>Rank</customfieldname>
+        <customfieldvalues>
+            <customfieldvalue>1|hystrb:</customfieldvalue>
+        </customfieldvalues>
+    </customfield>
 
 |GUI name|XML name|Type|
 | --- | --- | --- |
