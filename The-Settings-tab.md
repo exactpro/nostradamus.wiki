@@ -39,7 +39,7 @@ Example: piece of XML file
  _</customfield>_
 
 |GUI name|XML name|Type|
-| --- | | --- | --- |
+| --- | --- | --- |
 |BugRank|Rank|Categorical|
 
 **Marking the Areas of Testing**
