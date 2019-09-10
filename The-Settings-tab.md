@@ -1,4 +1,5 @@
 [[/images/Settings/menu.png|menu]]
+
 The work of this mode is devoted to defining settings.
 
 [[/images/Settings/Settings.png|Settings]]
@@ -17,3 +18,23 @@ In order to add fields which are not mandatory, you can use the special fields u
 
 The GUI name is the name that will be displayed in the Nostradamus GUI. The XML name is the name that is used for this field in the uploaded file. 
 There are several types of fields that can be used.
+
+| Type name | Type description |
+| --- | --- |
+|text|This type of attribute represents a whole matching string.|
+|text1|This type of attribute represents a matching substring.|
+|text2|This type of attribute represents several matching substrings.|
+|number|This type of attribute represents a floating-point number.|
+|categorical|This type of attribute represents a fixed set of nominal values.|
+|bool|This type of attribute represents a boolean value, i.e. 0 or 1.|
+|date|This type of attribute represents a date.|
+
+Example: piece of XML file
+
+> > > <customfield id="customfield_12311940" >
+> > >     <customfieldname>Rank</customfieldname>
+> > >     <customfieldvalues>
+> > >         <customfieldvalue>1|hystrb:</customfieldvalue>
+> > >     </customfieldvalues>
+> > > </customfield>
+
