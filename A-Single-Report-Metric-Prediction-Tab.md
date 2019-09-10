@@ -1,4 +1,4 @@
-[[/images/Single_prediction/Menu.png|Menu]]
+[[/images/Single_prediction/menu.png|menu]]
 
 The work of this mode requires the existence of some built models.
 
