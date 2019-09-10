@@ -10,7 +10,7 @@ Left-click on any part of this field. Recommendations are formed in the form of 
 
 [[/images/Single_prediction/Pie_chart.png|Pie_chart]]
 
-[[/images/Single_prediction/Pie_chart.png|Bar_chart_area]]
+[[/images/Single_prediction/Bar_chart_area.png|Bar_chart_area]]
 
 In order to clarify prediction yoг can highlight term which lead to such results.
 
