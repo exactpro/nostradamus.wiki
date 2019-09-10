@@ -31,10 +31,19 @@ There are several types of fields that can be used.
 
 Example: piece of XML file
 
-> > > <customfield id="customfield_12311940" >
-> > >     <customfieldname>Rank</customfieldname>
-> > >     <customfieldvalues>
-> > >         <customfieldvalue>1|hystrb:</customfieldvalue>
-> > >     </customfieldvalues>
-> > > </customfield>
+ _<customfield id="customfield_12311940" >_
+     _<customfieldname>Rank</customfieldname>_
+     _<customfieldvalues>_
+         _<customfieldvalue>1|hystrb:</customfieldvalue>_
+     _</customfieldvalues>_
+ _</customfield>_
 
+|GUI name|XML name|Type|
+| --- | | --- | --- |
+|BugRank|Rank|Categorical|
+
+**Marking the Areas of Testing**
+
+If there’s no need to mark the areas of testing for bug reports, keep the default mode.
+
+The Name column is used for entering the name of the area of testing. You can enter the components that describe your area in the Area of testing column.
