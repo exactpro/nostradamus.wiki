@@ -1,6 +1,6 @@
 The work of this mode requires the existence of some built models.
 
-Enter the text of the potential bug report into the input field.
+Enter the text of the potential bug report into the input field and click on the _Predict_ button.
 
 [[/images/Single_prediction/Text_area.png|Text_area]]
 
@@ -10,3 +10,10 @@ Left-click on any part of this field. Recommendations are formed in the form of 
 
 [[/images/Single_prediction/Pie_chart.png|Pie_chart]]
 
+In order to clarify prediction yoг can highlight term which lead to such results.
+
+[[/images/Single_prediction/Highlight.png|Highlight]]
+
+In order to reset highlighting settings, click the _Clear_ button.
+
+[[/images/Single_prediction/Clear.png|Clear]]
