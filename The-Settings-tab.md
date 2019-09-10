@@ -50,9 +50,8 @@ The _Name_ column is used for entering the name of the area of testing. You can 
 
 The **+** button is used for adding a new area. The **X** button is used for removing an area. 
 
-[[/images/Settings/AoT1.png|AoT1]]
+[[/images/Settings/AoT.png|AoT]]
 
-[[/images/Settings/AoT2.png|AoT2]]
 
 **Axes for significant words**
 
