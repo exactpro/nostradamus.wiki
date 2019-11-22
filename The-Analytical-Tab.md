@@ -100,6 +100,4 @@ Relative frequency and frequency density charts are built for the time to resolv
 
 ## Model training and building
 
-It’s necessary to select ‘yes’ in the drop-down Marking the Areas of Testing menu
-
-hen, press the Train button. If the yes flag is not chosen for Marking the Areas of Testing, then the Train button will be disabled.
+Click on the Train button in order to start training process
