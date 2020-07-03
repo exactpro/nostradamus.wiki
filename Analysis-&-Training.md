@@ -5,7 +5,7 @@ There is no need to do anything: data extraction is fully automated 🤖
 Nostradamus starts data gathering as soon as the application is started.
 
 ### Filtering
-You can easily filter your data by specific conditions using the Filter card. Initially, it has all the basic Jira-issue fields, but if you need to add some other fields and/or edit the existing ones, they can be configured in the Settings menu.
+You can easily filter your data by specific conditions using the Filter card. Initially, it has all the basic Jira-issue fields, but if you need to add some other fields and/or edit the existing ones, they can be configured in the [Settings](https://github.com/exactpro/nostradamus/wiki/Settings) menu.
 
 The application provides the following filtering types:
 - Text Search can be performed using one of the following options:  
@@ -34,7 +34,7 @@ The card presents the terms which are frequently used in bug descriptions.
 The card presents the most significant terms – based on significance weight – that are extracted from bug descriptions. The terms can be calculated for the following categories which are based on your data:
 - Priorities
 - Resolutions
-- Areas of testing (have to be added on the Settings page)
+- Areas of testing (have to be added on the [Settings](https://github.com/exactpro/nostradamus/wiki/Settings) page)
 
 ### Statistics
 Statistical info for the following metrics:
@@ -44,4 +44,4 @@ Statistical info for the following metrics:
 
 ### Training
 The application can be trained using the filtered data to predict different metrics based on bug attributes.
-To start training, just configure the training settings in the Settings menu and hit the Train Models button.
+To start training, just configure the training settings in the [Settings](https://github.com/exactpro/nostradamus/wiki/Settings) menu and hit the `Train Models` button.
